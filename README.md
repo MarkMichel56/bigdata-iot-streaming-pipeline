@@ -29,7 +29,7 @@ flowchart TB
     F --> H["InfluxDB"]
     H --> I["Grafana"]
 
-    G --> J["HDFS<br/>Bronze / Silver / Gold"]
+    G --> J["HDFS<br/>"]
 ```
 
 ## 3. Technology stack
