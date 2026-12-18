@@ -29,3 +29,7 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Experimental files - not part of final project
+/spark/jobs/pro_sprak/
+/json/*.json
